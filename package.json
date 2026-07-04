@@ -1,0 +1,31 @@
+{
+  "name": "statistical-inference-toolkit",
+  "version": "0.1.0",
+  "description": "From-scratch, dependency-free numerical statistics in TypeScript: descriptive stats, Spearman rank correlation, Kruskal-Wallis H-test, and the special-function machinery (Lanczos log-gamma, incomplete gamma, normal/chi-squared CDFs) behind them.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "statistics",
+    "numerical-methods",
+    "spearman",
+    "kruskal-wallis",
+    "incomplete-gamma",
+    "lanczos",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "vitest": "^2.1.1"
+  }
+}
